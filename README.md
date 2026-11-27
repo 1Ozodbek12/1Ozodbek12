@@ -1,40 +1,51 @@
-👋 Hi, I’m Ozodbek Nasullayev!
 
-💻 Aspiring Software Developer | Python Learner
+<h1 align="center">👋 Hey, I'm Ozodbek Nasullayev</h1>
 
-I’m a passionate beginner in programming who enjoys learning new technologies, solving problems, and turning ideas into code.
+<h3 align="center">💻 Aspiring Python Developer</h3>
 
-🚀 About Me
+<p align="center">
+  🚀 Learning | Building | Growing
+</p>
 
-• 🌱 Currently learning Python and improving my programming skills.
-• 💡 Interested in software development and technology.
-• 🎯 Focused on becoming a skilled software developer.
-• 📚 Always eager to learn something new.
-• 🔥 Believe in consistency, hard work, and continuous improvement.
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=00C7FF&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub!;Python+Developer+in+Progress;Always+Learning+New+Things" />
+</p>
 
-🛠️ Tech Stack
+---
 
-• Python
-• Git & GitHub
-• VS Code
+### 👨‍💻 About Me
 
-📫 My Goal
+- 👋 My name is Ozodbek Nasullayev.
+- 🌱 Currently learning Python.
+- 💡 Interested in software development.
+- 🎯 My goal is to become a professional developer.
+- 🔥 I believe in hard work and continuous learning.
 
-To grow as a developer, build useful projects, and never stop learning.
+### 🛠️ Tech Stack
 
-“Every expert was once a beginner.” 🚀
+<p>
+  <img src="https://skillicons.dev/icons?i=python,git,github,vscode" />
+</p>
 
-<!--
-**1Ozodbek12/1Ozodbek12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 📊 GitHub Statistics
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Ozodbek12&show_icons=true&theme=tokyonight&hide_border=true" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ozodbek12&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+### 🔥 My Motto
+
+<h3 align="center">
+  "Dream big. Start small. Never stop coding."
+</h3>
+
+<p align="center">
+  ⭐ Thanks for visiting my profile!
+</p>
+
 - ⚡ Fun fact: ...
 -->
